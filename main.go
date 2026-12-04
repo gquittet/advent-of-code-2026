@@ -2,9 +2,13 @@ package main
 
 import (
 	"fmt"
+
+	"aoc-2026/day1"
 )
 
-var days = [][2]func() int{}
+var days = [][2]func() int{
+	{day1.Part1, day1.Part2},
+}
 
 func run(day, part int) {
 	for i, parts := range days {
