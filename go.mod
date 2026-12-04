@@ -1,0 +1,5 @@
+module aoc-2026
+
+go 1.27.4
+
+require github.com/spf13/pflag v1.1.0 // indirect
