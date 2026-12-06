@@ -5,11 +5,13 @@ import (
 
 	"aoc-2026/day1"
 	"aoc-2026/day2"
+	"aoc-2026/day3"
 )
 
 var days = [][2]func() int{
 	{day1.Part1, day1.Part2},
 	{day2.Part1, day2.Part2},
+	{day3.Part1, day3.Part2},
 }
 
 func run(day, part int) {
